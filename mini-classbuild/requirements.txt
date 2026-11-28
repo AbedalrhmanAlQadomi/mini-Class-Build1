@@ -1,0 +1,7 @@
+groq>=0.11  # Official Groq SDK for LLM API calls
+python-dotenv>=1.0  # Loads environment variables from .env
+streamlit>=1.36  # Web interface and AppTest framework
+pydantic>=2,<3  # Structured output validation (Pydantic v2 API)
+pypdf>=4.0  # In-memory PDF text extraction
+sentence-transformers>=3.0  # Local embedding model (all-MiniLM-L6-v2)
+numpy>=1.24  # Vector mathematics and cosine similarity

@@ -1,0 +1,1 @@
+"""Mini ClassBuild application package."""
